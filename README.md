@@ -11,9 +11,15 @@
 
 FirstHandOS turns an ambulance body camera and the medic's voice into an approved hospital handover. It records what was said, what the camera saw and what the monitor showed while the crew works, sends nothing until a person says yes, and tracks which version the hospital accepted. Built for Build with Google Gemini (PS02: Voice-Driven Agentic Workflow Automation).
 
+## Watch the demo
+
+<p align="center"><a href="https://youtu.be/tyYfPMY4M1s"><img src="docs/img/demo-thumbnail.jpg" alt="Watch the FirstHandOS demo on YouTube" width="80%"></a></p>
+
+<p align="center"><b><a href="https://youtu.be/tyYfPMY4M1s">▶ Click the picture to watch the demo on YouTube</a></b></p>
+
 ## Try it
 
-**Marketing landing (local):** see [`landing/`](landing/) — `cd landing && npm install && npm run dev`
+**Landing page: [firsthandos-landing-326060179175.us-central1.run.app](https://firsthandos-landing-326060179175.us-central1.run.app)** (source in [`landing/`](landing/), container in [`landing/Dockerfile`](landing/Dockerfile))
 
 **Live: [firsthandos-326060179175.us-central1.run.app](https://firsthandos-326060179175.us-central1.run.app)**
 
